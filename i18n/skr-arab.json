@@ -1,9 +1,11 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"cookieconsent-manage-preferences-short": "ترجیحاں سنبھالو",
 	"cookieconsent-simple-dialog-title": "کوکیز",
 	"cookieconsent-cancel": "منسوخ"
 }
